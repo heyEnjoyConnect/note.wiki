@@ -13,4 +13,11 @@ array.forEach(function(value) {});
 // value i is not number. It's return string
 // for object key tour, Not suitable for array use
 for(var i in array) {}
+
+// for of
+// It can use break; and return;
+// It can tour array's data
+// It can control String and Unicode array
+// It can control Map, Set object
+for(var i of array) {}
 ```
