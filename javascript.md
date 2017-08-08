@@ -21,3 +21,13 @@ for(var i in array) {}
 // It can control Map, Set object
 for(var i of array) {}
 ```
+
+## object
+```
+// return array
+obj = {
+    "1" : "a",
+    "2" : "b"
+};
+object.keys(obj);
+```
