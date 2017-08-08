@@ -30,4 +30,14 @@ obj = {
     "2" : "b"
 };
 object.keys(obj);
+
+// set object
+// It's good for remove overlap
+var WORDS = new Set(words);
+for(var i of WORDS) {}
+
+// map object
+// It can get each key, value
+var BOOKS = new Map(books);
+for(var [key, value] of BOOKS) {}
 ```
