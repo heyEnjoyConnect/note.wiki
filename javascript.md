@@ -36,6 +36,16 @@ object.keys(obj);
 var WORDS = new Set(words);
 for(var i of WORDS) {}
 
+// set2
+let iterable = new Set([1, 1, 2, 2, 3, 3]);
+
+for (let value of iterable) {
+  console.log(value);
+}
+// 1
+// 2
+// 3
+
 // map object
 // It can get each key, value
 var BOOKS = new Map(books);
