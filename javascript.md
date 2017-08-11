@@ -1,4 +1,5 @@
 ## for of loop
+[Example](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Statements/for...of)
 
 
 ```
@@ -22,7 +23,6 @@ for(var i in array) {}
 for(var i of array) {}
 ```
 
-## object
 ```
 // return array
 obj = {
