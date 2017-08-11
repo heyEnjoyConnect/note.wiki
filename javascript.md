@@ -10,6 +10,22 @@ for(var i = 0; i < array.length; i++) {}
 // not working break; and return;
 array.forEach(function(value) {});
 
+// forEach2
+function result(value, index) {
+  console.log('value:'+value);
+  console.log('index:'+index);
+}
+
+var arr = ['aa','bb','cc'];
+
+arr.forEach(result);
+// value:aa
+// index:0
+// value:bb
+// index:1
+// value:cc
+// index:2
+
 // for in
 // value i is not number. It's return string
 // for object key tour, Not suitable for array use
