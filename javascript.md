@@ -1,3 +1,47 @@
+## call, apply, bind
+```
+// example1
+var a = function(x) { return x; };
+a(1);
+a.call(null, 1);
+a.call(null, [1]);
+
+// example2
+var obj = {
+  str = 'text',
+  func = function() { return this.str; };
+};
+
+var obj2 = {
+  str = 'text2'
+};
+
+obj.func();  // text
+obj.func.call(obj2);  // text2
+
+// example3
+function func() {return arguments;}
+func(1, 'string', true);  // [1, 'string', true] => It's not array. Looks like array
+
+function func2() {return arguments.join();} // Uncaught TypeError: arguments.join is not a function
+
+function func3() {return Array.prototype.join.call(arguments);}
+func3(1, 'string', true);  // 1,string,true
+
+// example4
+var obj = {
+  str = 'text',
+  func = function() { return this.str; };
+};
+
+var obj2 = {
+  str = 'text2'
+};
+
+var test = obj.func.bind(obj2);
+test();  // text2
+```
+
 ## array method
 ```
 // join()
