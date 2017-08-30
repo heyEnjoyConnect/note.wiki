@@ -71,6 +71,13 @@ var a = [1,2,3,4,5];
 a.filter(function(x){return x<3});  // [1,2]
 ```
 
+```
+// every(), some()
+var a = [1,2,3,4,5];
+a.every(function(x){return x<6;});  // true
+a.some(function(x){return x<3;});  // true
+```
+
 
 
 ## for of loop
