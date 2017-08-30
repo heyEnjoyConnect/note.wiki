@@ -50,7 +50,7 @@ a.unshift(333);  // [333, 3]
 ```
 
 ```
-forEach()
+// forEach()
 var a = [1,2,3,4,5];
 var sum = 0;
 a.forEach(function(value){sum += value});  // 15
@@ -60,9 +60,15 @@ a.forEach(function(value, index, arr){arr[index] = value + 1});  // [2,3,4,5,6]
 ```
 
 ```
-map()
+// map()
 var a = [1,2,3];
 var b = a.map(function(x){return x*x});  // [1,4,9]
+```
+
+```
+// filter()
+var a = [1,2,3,4,5];
+a.filter(function(x){return x<3});  // [1,2]
 ```
 
 
