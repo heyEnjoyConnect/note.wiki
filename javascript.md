@@ -40,13 +40,27 @@ a.splice(1,1);  // [5]
 ```
 
 ```
-push(), pop(), unshift(), shift()
+// push(), pop(), unshift(), shift(): Don't Keep Existing Array
 var a = [];
 a.push(1,2);  // [1, 2]
 a.pop();  // [1]
 a.push(3);  // [1, 3]
 a.shift();  // [3]
 a.unshift(333);  // [333, 3]
+```
+
+```
+forEach()
+var a = [1,2,3,4,5];
+var sum = 0;
+a.forEach(function(value){sum += value});  // 15
+
+var a = [1,2,3,4,5];
+a.forEach(function(value, index, arr){arr[index] = value + 1});  // [2,3,4,5,6]
+```
+
+```
+map()
 ```
 
 
