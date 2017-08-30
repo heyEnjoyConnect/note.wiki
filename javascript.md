@@ -1,3 +1,46 @@
+## array method
+```
+// join()
+var a = [1,2,3,4,5];
+a.join();  // result type string: 1,2,3,4,5
+a.join('==');  // 1==2==3==4==5
+```
+
+```
+// reverse()
+var a = [1,2,3,4,5];
+a.reverse();  // [5,4,3,2,1]
+```
+
+```
+// sort()
+var a = [10,1,2,3,4,5];
+a.sort();  // Ascending order: [1,10,2,3,4,5]
+a.sort(function(a,b){return a-b;});  // If it is smaller than 0: [1,2,3,4,5,10]
+```
+
+```
+// concat(): Keep Existing Array
+var a = [1,2,3,4,5];
+a.concat(4,5);  // [1,2,3,4,5,4,5]
+```
+
+```
+// slice(): Keep Existing Array
+var a = [1,2,3,4,5];
+a.slice(3);  // [4,5]
+a.slice(-3,-1);  // [3,4]
+```
+
+```
+// splice(): Don't Keep Existing Array
+var a = [1,2,3,4,5];
+a.splice(0,3);  // [4,5]
+a.splice(1,1);  // [5]
+```
+
+
+
 ## for of loop
 [Example](https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Statements/for...of)
 
