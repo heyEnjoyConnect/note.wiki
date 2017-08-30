@@ -39,6 +39,16 @@ a.splice(0,3);  // [4,5]
 a.splice(1,1);  // [5]
 ```
 
+```
+push(), pop(), unshift(), shift()
+var a = [];
+a.push(1,2);  // [1, 2]
+a.pop();  // [1]
+a.push(3);  // [1, 3]
+a.shift();  // [3]
+a.unshift(333);  // [333, 3]
+```
+
 
 
 ## for of loop
