@@ -2,12 +2,12 @@
 * 참고 url: https://opentutorials.org/course/2136/11850  
 * Chrome V8 Javascript engine 으로 빌드된 Javascript 런타임.  
 * Javascript 런타임(프로그램이 실행되고 있는 때 존재하는 곳, 프로그래밍 언어가 구동되는 환경), 오픈소스 라이브러리  
-** 예전에는 자바스크립트 런타임이 브라우저만 있었다.  
-** Node.js 는 REPL(Read, Eval, Print, Loop)를 통해서 런타임 제공  
-*** Read: 유저의 입력 값을 받아서 메모리에 저장  
-*** Eval: 입력 값의 평가, 실행  
-*** Print: Eval로 인해 반환된 값을 출력  
-*** Loop: 1~3을 반복  
+  * 예전에는 자바스크립트 런타임이 브라우저만 있었다.  
+  * Node.js 는 REPL(Read, Eval, Print, Loop)를 통해서 런타임 제공  
+    * Read: 유저의 입력 값을 받아서 메모리에 저장  
+    * Eval: 입력 값의 평가, 실행  
+    * Print: Eval로 인해 반환된 값을 출력  
+    * Loop: 1~3을 반복  
 * 이벤트 기반, 논 블로킹 I/O 모델을 사용해 가별고 호율적  
 * javascript 에서 서버를 개발할 수 있다던데?  
 
