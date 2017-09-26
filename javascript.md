@@ -9,6 +9,8 @@
     * Print: Eval로 인해 반환된 값을 출력  
     * Loop: 1~3을 반복  
 * 이벤트 기반, 논 블로킹 I/O 모델을 사용해 가별고 호율적(single thread, async I/O)  
+  * single thread: 하나의 request를 받으면 처리 후 file I/O, network 처리 등이 있을 경우  
+    I/O 요청을 보내 놓고 작업 하다가 I/O 요청이 끝나면 이벤트를 받아서 처리하여 고성능. 
 * javascript 에서 서버를 개발할 수 있다던데?  
 
 ### 장점
