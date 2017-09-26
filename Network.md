@@ -24,6 +24,10 @@ http res code중 하나인 304는 반드시 제거
 
 몇가지 용어
 
+http 요청 방식 중 get, post 차이점
+* get: URL에 변수 포함, 데이터 노출, 길이 제한 있음, 캐시될 수 있음. 
+* post: 데이터가 BODY 에 포함, URL에 데이터 노출 안됨, 길이 제한 없음, 캐시되지 않음.  
+
 host: 인터넷을 통해 여러 컴퓨터들과 쌍방향 통신이 가능한 컴퓨터!
 
 ex) https://google.co.kr/search?q=web
