@@ -1,3 +1,8 @@
+## Javascript
+* interpreter 언어. 
+  * 장점: 컴파일 없이 한줄 한줄 처리 되어서 수정, 확인이 편리하다.  
+  * 단점: 컴파일 언어보다 실행속도가 느리다.  
+
 ## Node.js
 * 참고 url: https://opentutorials.org/course/2136/11850  
 * Chrome V8 Javascript engine 으로 빌드된 Javascript 런타임.  
