@@ -1,7 +1,5 @@
 `Developer develop 취지는 개발에 대한 경험이 전혀 없다는 전제 조건으로 시작합니다.`
 
-# 1. Front End? Developer roadmap?
-
 ## Notice
 * 아래 내용은 당장 모든 것을 숙지할 필요는 없으며 가벼운 마음으로 읽어보도록 하자.  
 
