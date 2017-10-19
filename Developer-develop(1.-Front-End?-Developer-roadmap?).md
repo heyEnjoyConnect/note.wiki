@@ -9,3 +9,4 @@ Front-End?!
 
 [developer roadmap](https://github.com/kamranahmedse/developer-roadmap)  
 [우리의 코딩 습관을 어떻게 길들이면 좋을까?](https://joshua1988.github.io/web_dev/change-the-way-you-learn-to-code/)  
+[개발자가 되고 싶으세요?](http://book.naver.com/bookdb/book_detail.nhn?bid=8968242). 
