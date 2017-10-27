@@ -1,5 +1,12 @@
 ## commit 수정 및 이전 버전으로 돌아하기
 ```
+// upstream repo
+$ git remote -v  // remote 가능한 리스트
+$ git remote add upstream gitUrl // remote 가능한 리스트 추가
+$ git fetch upstream // sync
+$ git master upstream/master  // 내 로컬 master에 sync
+
+
 // 바로 이전 commit message수정
 $ git commit --amend
 
