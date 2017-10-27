@@ -4,7 +4,7 @@
 $ git remote -v  // remote 가능한 리스트
 $ git remote add upstream gitUrl // remote 가능한 리스트 추가
 $ git fetch upstream // sync
-$ git master upstream/master  // 내 로컬 master에 sync
+$ git merge upstream/master  // 내 로컬에에 특정 branch sync
 
 
 // 바로 이전 commit message수정
