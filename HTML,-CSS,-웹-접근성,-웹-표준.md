@@ -22,4 +22,33 @@ html의 문서를 특정 tag, class, id 등을 선택자로 사용해서 꾸밀 
   * WAI-ARIA는 특정 요소에 특정 역할(role)을 부여할 수 있는 규격이다.
 `<span onclick="location.href='#'" role="link">LINK</span>`
   * 역할(role) 외에 상태(state)나 속성(Property)을 부여할 수 있다.
-`<span role="checkbox" aria-checked="aria-checked">CHECKBOX</span>`
+`<span role="checkbox" aria-checked="aria-checked">CHECKBOX</span>`  
+
+## 다국어 폰트 대응
+<PC> 
+[영어/터키어/러시아어/스페인어/베트남]
+1순위 : Arimo (Regular/Bold)
+2순위 : Tahoma (Regular/Bold)
+ 
+[한국어]
+1순위 : 나눔고딕 (Regular/Bold)
+2순위 : 맑은고딕 (Regular/Bold)
+3순위 : 돋움
+ 
+[일본어]
+1순위 : Meiryo UI (Regular/Bold)
+2순위 : Meiryo (Regular/Bold)
+3순위 : Hiragino Kaku Gothic Pro (Regular/Bold)
+4순위 : MS PGothic
+ 
+[중국어 CN]
+1순위 : MS JhengHei (Regular/Bold)
+2순위 : MS PGothic
+ 
+[중국어 TW]
+1순위 : MS JhengHei (Regular/Bold)
+2순위 : MS PGothic
+ 
+[태국어]
+1순위 : Tahoma (Regular/Bold)
+2순위 : Arial Unicode MS
