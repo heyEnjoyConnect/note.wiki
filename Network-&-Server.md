@@ -129,3 +129,12 @@ HTTPS## port 번호 443 => 서버의 인증서가 존재해야 하는데 단일 
 SSL
 
 ssl(secure socket layer) 프로토콜은 처음에 netscape사에서 웹서버와 브라우저 사이의 보안을 위해 만들었다. ssl은 certification authority(ca)라 불리는 서드파티로부터 서버와 클라이언트의 인증을 하는데 사용.
+
+
+## Redis (Remote Dictionary Server)
+- NoSQL(Not only SQL), 단순 검색, 추가가 쉽다.  
+- 처리 속도가 빠르다. 속도가 느린 DISK 를 거치지 않고 메모리에만 저장되므로 빠르다.  
+- 프로세스가 죽거나 장비가 Shutdown 되면 데이터가 사라진다.  
+- 만료일 지정 가능하다.  
+- 메모리가 부족하면 LRU(Least recently used) 알고리즘에 의해 데이터가 삭제된다.  
+
