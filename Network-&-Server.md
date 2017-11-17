@@ -133,6 +133,7 @@ ssl(secure socket layer) 프로토콜은 처음에 netscape사에서 웹서버�
 
 ## Redis (Remote Dictionary Server)
 - NoSQL(Not only SQL), 단순 검색, 추가가 쉽다.  
+- key, value 형태의 Database.  
 - 처리 속도가 빠르다. 메모리, DISK에 저장하지만 속도는 Memcached 와 큰 차이가 없다.  
 - 프로세스가 죽거나 장비가 Shutdown 되도 Data 복구가 가능하다.  
 - 만료일 지정하여 데이터 삭제 가능하다.  
