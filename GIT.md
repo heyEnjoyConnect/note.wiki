@@ -1,3 +1,9 @@
+## 원격 branch 가져오기  
+```
+$ git branch -r  // 원격 branch list
+$ git branch -t origin/branchName  
+```
+
 ## commit 수정 및 이전 버전으로 돌아하기
 ```
 // upstream repo
